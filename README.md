@@ -22,8 +22,6 @@ From the repository root, run the program for a question with:
 dart run question_1/main.dart
 ```
 
-Replace `question_1` with `question_2`, `question_3`, `question_4`, or `question_5` to run another solution. Questions 1–4 ask for input in the terminal. Question 5 displays five student records directly.
-
 ## Solutions
 
 - `question_1/main.dart`: reads student details and five marks, then prints the total, average, and pass/fail result. The pass mark is an average of 50%.
